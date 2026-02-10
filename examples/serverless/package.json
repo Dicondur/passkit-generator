@@ -11,7 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "passkit-generator": "^2.0.4",
-    "serverless": "^1.71.1"
+    "serverless": "^4.31.2"
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.51",
