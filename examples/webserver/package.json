@@ -9,7 +9,7 @@
     "build": "cd ..; npm run build; cd examples"
   },
   "dependencies": {
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "node-fetch": "^2.6.0"
   },
   "devDependencies": {
